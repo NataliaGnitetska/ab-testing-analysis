@@ -3,6 +3,7 @@
 SQL • Python • Pandas • Google Colab • Tableau Public • Data Cleaning • Data Aggregation • Conversion Rate Analysis • A/B Testing • Statistical Analysis • Data Visualization
 
 ## 📌 Dashboard Preview
+[Tableau Public Dashboard](https://public.tableau.com/app/profile/.73867364/viz/AB_Testing_final_work/ABTestingStatisticalAnalysis)
 
 ![A/B Testing Results](screenshots/ab_testing_results.png)
 
@@ -147,7 +148,7 @@ SQL • Python • Pandas • Google Colab • Tableau Public • Data Cleaning 
 - фільтр за номером A/B-тесту;
 - пояснення використаної статистичної методології.
 
-[Tableau Public Dashboard](ТУТ_ПОСИЛАННЯ_НА_ФІНАЛЬНИЙ_ДАШБОРД)
+[Tableau Public Dashboard](https://public.tableau.com/app/profile/.73867364/viz/AB_Testing_final_work/ABTestingStatisticalAnalysis)
 
 ## 📌 Висновки
 
