@@ -4,11 +4,9 @@ SQL • Python • Pandas • Google Colab • Tableau Public • Data Cleaning 
 
 ## 📌 Dashboard Preview
 
-### A/B Testing Results
-![A/B Testing Results](images/ab_testing_results.png)
+![A/B Testing Results](screenshots/ab_testing_results.png)
 
-### A/B Testing — Statistical Analysis
-![Statistical Analysis](images/ab_testing_analysis.png)
+![Statistical Analysis](screenshots/ab_testing_analysis.png)
 
 ## 📌 Опис проєкту
 
@@ -18,7 +16,7 @@ SQL • Python • Pandas • Google Colab • Tableau Public • Data Cleaning 
 
 ## 📌 Google Colab
 
-[Переглянути ноутбук з аналізом A/B-тестування](ТУТ_ПОСИЛАННЯ_НА_COLAB)
+[Переглянути ноутбук з аналізом A/B-тестування](https://colab.research.google.com/drive/1aLIoEi2TWCGBdf7dPXDp8sT2NcWrDb00?usp=sharing)
 
 ## 📌 Дані
 Для аналізу використовується набір даних у форматі CSV, отриманий із бази даних за допомогою SQL-запиту та підготовлений для подальшого аналізу.
