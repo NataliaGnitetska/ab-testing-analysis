@@ -1,3 +1,5 @@
+[Українська](README.uk.md) | [English](README.md)
+
 # A/B Testing Analysis
 
 SQL • Python • Pandas • Google Colab • Tableau Public • Data Cleaning • Data Aggregation • Conversion Rate Analysis • A/B Testing • Statistical Analysis • Data Visualization
