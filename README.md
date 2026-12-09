@@ -123,7 +123,8 @@ SQL • Python • Pandas • Google Colab • Tableau Public • Data Cleaning 
 
 Підсумкова таблиця містить показники конверсії тестової та контрольної груп, відносну зміну конверсії, Z-статистику, p-value та ознаку статистичної значущості.
 
-[CSV Results](ТУТ_ПОСИЛАННЯ_НА_ОНОВЛЕНИЙ_CSV)
+[CSV Results](https://drive.google.com/file/d/1D55XSmFDZSFdWwQapYlzFAUcooXKs2af/view?usp=sharing)
+
 
 ## 📌 Візуалізація результатів у Tableau
 
